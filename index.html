@@ -1,0 +1,173 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Interactivo</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <nav class="menu" aria-label="Navegación">
+      <a class="menu__item is-active" href="#home">Sobre mí</a>
+      <a class="menu__item" href="#educacion">Educación</a>
+      <a class="menu__item" href="#experiencia">Experiencia</a>
+      <a class="menu__item" href="#habilidades">Habilidades</a>
+      <a class="menu__item" href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <button class="mode-btn" id="modeBtn" type="button" aria-pressed="false">
+    Oscuro
+  </button>
+
+  <main class="pages" id="pages">
+    <!-- HOME -->
+    <section id="home" class="page">
+      <div class="center">
+        <h1 class="hero-name">DAIRA BAENA MELCHOR</h1>
+
+        <div class="tape" id="tape" aria-label="Cinta de imágenes">
+          <div class="tape__track" id="tapeTrack">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1520975958221-0c2d3b8d9a1a?auto=format&fit=crop&w=900&q=80" alt="Imagen 1">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280695-3c687fd643ed?auto=format&fit=crop&w=900&q=80" alt="Imagen 2">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1520697222865-7d2c53d0fdc1?auto=format&fit=crop&w=900&q=80" alt="Imagen 3">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=900&q=80" alt="Imagen 4">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280690-ccf63b6b8b28?auto=format&fit=crop&w=900&q=80" alt="Imagen 5">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280692-90611298b6f9?auto=format&fit=crop&w=900&q=80" alt="Imagen 6">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1520974735194-6d00c8e1c5ab?auto=format&fit=crop&w=900&q=80" alt="Imagen 7">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280698-8fccf72b6a3b?auto=format&fit=crop&w=900&q=80" alt="Imagen 8">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280697-3c1e6440c8c6?auto=format&fit=crop&w=900&q=80" alt="Imagen 9">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1520975958228-2e2f9d8bca1e?auto=format&fit=crop&w=900&q=80" alt="Imagen 10">
+
+            <!-- duplicado para bucle -->
+            <img class="tape__img" src="https://images.unsplash.com/photo-1520975958221-0c2d3b8d9a1a?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280695-3c687fd643ed?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1520697222865-7d2c53d0fdc1?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280690-ccf63b6b8b28?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280692-90611298b6f9?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1520974735194-6d00c8e1c5ab?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280698-8fccf72b6a3b?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1526481280697-3c1e6440c8c6?auto=format&fit=crop&w=900&q=80" alt="">
+            <img class="tape__img" src="https://images.unsplash.com/photo-1520975958228-2e2f9d8bca1e?auto=format&fit=crop&w=900&q=80" alt="">
+          </div>
+          <div class="tape__centerline" aria-hidden="true"></div>
+        </div>
+
+        <p class="bigtext">Diseñadora gráfica</p>
+      </div>
+    </section>
+
+    <!-- EDUCACIÓN -->
+    <section id="educacion" class="page">
+      <div class="wrap">
+        <h2>Educación</h2>
+
+        <!-- IMPORTANTE: data-accordion="edu" -->
+        <div class="grid3" data-accordion="edu">
+          <details class="box" open>
+            <summary>Graphic Design · 2024–2026 <span class="arrow">⌄</span></summary>
+            <p>CIC-Elisava.</p>
+            <p>Proyectos de gráfica publicitaria - Diseño gráfico aplicado a la publicidad - Medios informáticos (Adobe Creative Suite) - Tipografía - Fotografía aplicada - Programación</p>
+          </details>
+
+          <details class="box">
+            <summary>Marketing & Comunicación · 2022–2024 <span class="arrow">⌄</span></summary>
+            <p>Institut Premia de Mar.</p>
+            <p>Marketing digital - Políticas de marketing - Investigación comercial - Diseño y elaboración de material de comunicación - Medios y soportes de comunicación - Relaciones públicas y organización de eventos - Lanzamiento de productos y servicios - Gestión económica y financiera de la empresa.</p>
+          </details>
+
+          <details class="box">
+            <summary>Commercial Activities · 2020–2022 <span class="arrow">⌄</span></summary>
+            <p>Institut Premia de Mar.</p>
+            <p>Marketing en la actividad comercial - Procesos de venta - Dinamización del punto de venta - Comercio electrónico - Gestión de un pequeño comercio - Servicios de atención comercial - Aplicaciones informáticas para el comercio</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia" class="page">
+      <div class="wrap">
+        <h2>Experiencia</h2>
+
+        <!-- IMPORTANTE: data-accordion="exp" -->
+        <div class="grid3" data-accordion="exp">
+          <details class="box" open>
+            <summary>Retail / Soporte · 2025 <span class="arrow">⌄</span></summary>
+            <div class="preview"></div>
+            <p>Atención al cliente y apoyo visual (ejemplo).</p>
+          </details>
+
+          <details class="box">
+            <summary>Benetton · Visual · 2024 <span class="arrow">⌄</span></summary>
+            <div class="preview"></div>
+            <p></p>
+          </details>
+
+          <details class="box">
+            <summary>Freelance · Diseño · 2023– <span class="arrow">⌄</span></summary>
+            <div class="preview"></div>
+            <p></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="page">
+      <div class="wrap">
+        <h2>Habilidades</h2>
+
+        <div class="grid3">
+          <div class="card">
+            <h3>Programas</h3>
+            <ul>
+              <li>Illustrator</li><li>Photoshop</li><li>InDesign</li>
+              <li>After Effects</li><li>Premiere</li><li>Figma</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Competencias</h3>
+            <ul>
+              <li>Branding</li><li>Dirección de arte</li><li>Editorial</li>
+              <li>Contenido digital</li><li>Presentaciones</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Idiomas</h3>
+            <ul>
+              <li>ES / CAT</li><li>EN (alto)</li><li>FR (B2)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="page">
+      <div class="wrap">
+        <h2>Contacto</h2>
+
+        <div class="card big">
+          <p><b>Email:</b> dairabaena.mel.com</p>
+          <p><b>Tel:</b> +34 626 460 856</p>
+          <p><b>LinkedIn:</b> linkedin.com/in/daira-baena-06b691398</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="cv.js"></script>
+</body>
+</html>
+
+
+
+
+
